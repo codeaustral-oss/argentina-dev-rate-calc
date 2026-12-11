@@ -1,0 +1,25 @@
+{
+  "name": "@codeaustral-oss/argentina-dev-rate-calc",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "2026 Argentina nearshore software & AI engineering team cost, seniority band, timezone overlap, and US-onshore savings calculator.",
+  "main": "calc.mjs",
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "keywords": [
+    "argentina",
+    "nearshore",
+    "software-engineering",
+    "salary-calculator",
+    "latam",
+    "hiring",
+    "ai-engineers"
+  ],
+  "license": "MIT",
+  "homepage": "https://codeaustral-oss.github.io/argentina-dev-rate-calc/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/codeaustral-oss/argentina-dev-rate-calc.git"
+  }
+}
